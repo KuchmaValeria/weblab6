@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Задание 6 — Калькулятор стоимости услуги</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="calc.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Калькулятор стоимости услуги</h1>
+    </header>
+
+    <main class="container">
+        <form id="calc-form" class="block" action="#" method="post">
+            <div class="field">
+                <label for="quantity">Количество:</label>
+                <input type="text" id="quantity" name="quantity" value="1"
+                       inputmode="numeric" autocomplete="off">
+            </div>
+
+            <fieldset class="field">
+                <legend>Тип услуги:</legend>
+                <label class="choice">
+                    <input type="radio" name="service" value="consult"
+                           checked>
+                    Консультация — 1000 руб.
+                </label>
+                <label class="choice">
+                    <input type="radio" name="service" value="setup">
+                    Настройка компьютера — 2000 руб.
+                </label>
+                <label class="choice">
+                    <input type="radio" name="service" value="network">
+                    Монтаж локальной сети — 3000 руб.
+                </label>
+            </fieldset>
+
+            <div class="field" id="options-field" hidden>
+                <label for="option">Срочность:</label>
+                <select id="option" name="option">
+                    <option value="normal">Обычная — +0 руб.</option>
+                    <option value="urgent">Срочная — +500 руб.</option>
+                    <option value="express">В течение часа — +1000 руб.</option>
+                </select>
+            </div>
+
+            <div class="field" id="property-field" hidden>
+                <label class="choice">
+                    <input type="checkbox" id="property" name="property">
+                    Расширенная гарантия — +1500 руб.
+                </label>
+            </div>
+
+            <p id="result" class="result" role="status"></p>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>(c) Кучма Валерия</p>
+    </footer>
+
+</body>
+</html>
